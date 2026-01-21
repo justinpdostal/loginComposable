@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">loginTest2</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="login_to_the_system">Login to the System</string>
+</resources>
